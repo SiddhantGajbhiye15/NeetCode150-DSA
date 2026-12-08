@@ -1,0 +1,22 @@
+
+# VS Code settings
+.vscode/
+
+# Compiled C++ executable files
+*.exe
+*.out
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+*.idb
+
+# Temporary files
+*.tmp
+*.log
+
+# Windows system files
+Thumbs.db
+Desktop.ini
